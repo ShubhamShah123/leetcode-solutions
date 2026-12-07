@@ -48,7 +48,7 @@ Time:  O()
 Space: O()
 """
 from typing import List, Optional  # noqa: F401
-
+import pytest
 
 class Solution:
     def solve(self):
@@ -68,6 +68,12 @@ if __name__ == "__main__":
         result = s.solve(*args)
         status = "PASS" if result == expected else "FAIL"
         print(f"Test {{i}}: {{status}} | got={{result}} expected={{expected}}")
+        
+
+@pytest.mark.parametrize("args, expected", tests)
+def test_solution(args, expected):
+    s = Solution()
+    assert s.solve(*args) == expected
 '''
 
 
@@ -88,6 +94,15 @@ def main() -> None:
     file_name = f"{args.number:04d}-{slug}"
     folder = Path(args.topic_folder) / file_name
 
+    # print(args)
+
+    m = re.match(r"^\s*(\d{1,4})\s*[.\-:]?\s*(.+?)\s*$", args.title)
+    if not m:
+        raise SystemExit('Title must start with the problem number, e.g. "217 Contains Duplicate"')
+    number, title = int(m.group(1)), m.group(2)
+
+    # print(number, title)
+
     if folder.exists():
         raise SystemExit(f"Already exists: {folder}")
     folder.mkdir(parents=True)
@@ -107,7 +122,7 @@ def main() -> None:
     root_readme = Path("README.md")
     if root_readme.exists():
         row = (
-            f"| {args.number} | {args.title} | {args.difficulty} | "
+            f"\n| {args.number} | LC # {number} - {title} | {args.difficulty} | "
             f"{fields['topics']} | [{file_name}]({folder.as_posix()}) |\n"
         )
         with root_readme.open("a", encoding="utf-8") as f:
