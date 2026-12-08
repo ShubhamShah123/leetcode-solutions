@@ -5,5 +5,4 @@
 | 1 | LC # 1 Two Sum | Easy | Array, Hash Map | [0001-1-two-sum](arrays/0001-two-sum) |
 | 2 | LC # 217 - Contains Duplicates | Easy | Array, Hash Map | [0002-217-contains-duplicates](arrays/0002-217-contains-duplicates) |
 | 3 | LC # 242 - Valid Anagram | Easy | Array, Hash Map | [0003-242-valid-anagram](arrays/0003-242-valid-anagram) |
-
 | 4 | LC # 387 - First Unique Character String | Easy | Array, Hash Map | [0004-387-first-unique-character-string](arrays/0004-387-first-unique-character-string) |
