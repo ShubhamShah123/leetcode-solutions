@@ -48,7 +48,6 @@ Time:  O()
 Space: O()
 """
 from typing import List, Optional  # noqa: F401
-import pytest
 
 class Solution:
     def solve(self):
@@ -69,11 +68,6 @@ if __name__ == "__main__":
         status = "PASS" if result == expected else "FAIL"
         print(f"Test {{i}}: {{status}} | got={{result}} expected={{expected}}")
         
-
-@pytest.mark.parametrize("args, expected", tests)
-def test_solution(args, expected):
-    s = Solution()
-    assert s.solve(*args) == expected
 '''
 
 
@@ -123,7 +117,7 @@ def main() -> None:
     if root_readme.exists():
         row = (
             f"\n| {args.number} | LC # {number} - {title} | {args.difficulty} | "
-            f"{fields['topics']} | [{file_name}]({folder.as_posix()}) |\n"
+            f"{fields['topics']} | [{file_name}]({folder.as_posix()}) |"
         )
         with root_readme.open("a", encoding="utf-8") as f:
             f.write(row)
