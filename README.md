@@ -8,3 +8,7 @@
 | 4 | LC # 387 - First Unique Character String | Easy | Array, Hash Map | [0004-387-first-unique-character-string](arrays/0004-387-first-unique-character-string) |
 | 5 | LC # 169 - Majority Element | Easy | Array, Hash Map | [0005-169-majority-element](arrays/0005-169-majority-element) |
 | 6 | LC # 448 - Find Numbers Disappeared in Array | Easy | Array, Hash Map | [0006-448-find-numbers-disappeared-in-array](arrays/0006-448-find-numbers-disappeared-in-array) |
+| 7 | LC # 49 - Group Anagrams | Medium | Array, Hash Map | [0007-49-group-anagrams](arrays/0007-49-group-anagrams) |
+| 8 | LC # 347 - Top K Frequent Elments | Medium | Array, Hash Map | [0008-347-top-k-frequent-elments](arrays/0008-347-top-k-frequent-elments) |
+| 9 | LC # 238 - Product of array except self | Medium | Array, Hash Map | [0009-238-product-of-array-except-self](arrays/0009-238-product-of-array-except-self) |
+| 12 | LC # 560 - Subarray Sum equals K | Medium | Array, Hash Map | [0012-560-subarray-sum-equals-k](arrays/0012-560-subarray-sum-equals-k) |
