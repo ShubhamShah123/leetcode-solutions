@@ -11,4 +11,7 @@
 | 7 | LC # 49 - Group Anagrams | Medium | Array, Hash Map | [0007-49-group-anagrams](arrays/0007-49-group-anagrams) |
 | 8 | LC # 347 - Top K Frequent Elments | Medium | Array, Hash Map | [0008-347-top-k-frequent-elments](arrays/0008-347-top-k-frequent-elments) |
 | 9 | LC # 238 - Product of array except self | Medium | Array, Hash Map | [0009-238-product-of-array-except-self](arrays/0009-238-product-of-array-except-self) |
+| 10 | LC # 36 - Valid Sudoku | Medium | Array, Hash Map | [0010-36-valid-sudoku](arrays/0010-36-valid-sudoku) |
+| 11 | LC # 128 - Longest Consecutive Sequence | Medium | Array, Hash Map | [0011-128-longest-consecutive-sequence](arrays/0011-128-longest-consecutive-sequence) |
 | 12 | LC # 560 - Subarray Sum equals K | Medium | Array, Hash Map | [0012-560-subarray-sum-equals-k](arrays/0012-560-subarray-sum-equals-k) |
+| 13 | LC # 4 - Sum II | Medium | Array, Hash Map | [0013-4-sum-ii](arrays/0013-4-sum-ii) |
