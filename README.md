@@ -15,3 +15,5 @@
 | 11 | LC # 128 - Longest Consecutive Sequence | Medium | Array, Hash Map | [0011-128-longest-consecutive-sequence](arrays/0011-128-longest-consecutive-sequence) |
 | 12 | LC # 560 - Subarray Sum equals K | Medium | Array, Hash Map | [0012-560-subarray-sum-equals-k](arrays/0012-560-subarray-sum-equals-k) |
 | 13 | LC # 4 - Sum II | Medium | Array, Hash Map | [0013-4-sum-ii](arrays/0013-4-sum-ii) |
+| 14 | LC # 442 - Find All Duplicates in Array | Medium | Array, Hash Map | [0014-442-find-all-duplicates-in-array](arrays/0014-442-find-all-duplicates-in-array) |
+| 15 | LC # 525 - Contiguos Array | Medium | Array, Hash Map | [0015-525-contiguos-array](arrays/0015-525-contiguos-array) |
