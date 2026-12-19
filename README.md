@@ -18,3 +18,4 @@
 | 14 | LC # 442 - Find All Duplicates in Array | Medium | Array, Hash Map | [0014-442-find-all-duplicates-in-array](arrays/0014-442-find-all-duplicates-in-array) |
 | 15 | LC # 525 - Contiguos Array | Medium | Array, Hash Map | [0015-525-contiguos-array](arrays/0015-525-contiguos-array) |
 | 16 | LC # 41 - First Missing Positive | Hard | Array, Hash Map | [0016-41-first-missing-positive](arrays/0016-41-first-missing-positive) |
+| 17 | LC # 149 - Max Points on a Line | Hard | Array, Hash Map | [0017-149-max-points-on-a-line](arrays/0017-149-max-points-on-a-line) |
